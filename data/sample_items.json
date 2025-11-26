@@ -1,0 +1,63 @@
+[
+  {
+    "name": "Laptop Dell XPS",
+    "category": "Electronics",
+    "price": 1299.99,
+    "updated_at": "2024-11-20T10:30:00Z"
+  },
+  {
+    "name": "Wireless Mouse",
+    "category": "Electronics",
+    "price": 29.99,
+    "updated_at": "2024-11-21T14:15:00Z"
+  },
+  {
+    "name": "USB-C Cable",
+    "category": "Electronics",
+    "price": 15.50,
+    "updated_at": "2024-11-19T09:45:00Z"
+  },
+  {
+    "name": "Python Crash Course",
+    "category": "Books",
+    "price": 39.95,
+    "updated_at": "2024-11-22T11:20:00Z"
+  },
+  {
+    "name": "Clean Code",
+    "category": "Books",
+    "price": 42.50,
+    "updated_at": "2024-11-18T16:30:00Z"
+  },
+  {
+    "name": "Office Chair",
+    "category": "Furniture",
+    "price": 249.00,
+    "updated_at": "2024-11-23T08:00:00Z"
+  },
+  {
+    "name": "Standing Desk",
+    "category": "Furniture",
+    "price": 599.99,
+    "updated_at": "2024-11-21T13:45:00Z"
+  },
+  {
+    "name": "Monitor 27inch",
+    "category": "Electronics",
+    "price": 349.00,
+    "updated_at": "2024-11-20T15:10:00Z"
+  },
+  {
+    "name": "JavaScript Guide",
+    "category": "Books",
+    "price": 35.00,
+    "updated_at": "2024-11-19T12:05:00Z"
+  },
+  {
+    "name": "Ergonomic Keyboard",
+    "category": "Electronics",
+    "price": 79.99,
+    "updated_at": "2024-11-22T10:50:00Z"
+  }
+]
+
